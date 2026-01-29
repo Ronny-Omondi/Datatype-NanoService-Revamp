@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Base Quantities\" />
+    <Folder Include="Derived Quantities\" />
+    <Folder Include="Enumerations\" />
+    <Folder Include="Financial\" />
+    <Folder Include="Information\" />
+    <Folder Include="Serialization\" />
+    <Folder Include="ValueConverter\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.2" />
+  </ItemGroup>
+
+</Project>

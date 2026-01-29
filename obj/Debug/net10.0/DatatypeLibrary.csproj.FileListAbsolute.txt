@@ -1,0 +1,24 @@
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\bin\Debug\net10.0\DatatypeLibrary.deps.json
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\bin\Debug\net10.0\DatatypeLibrary.dll
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\bin\Debug\net10.0\DatatypeLibrary.pdb
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.csproj.AssemblyReference.cache
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.AssemblyInfoInputs.cache
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.AssemblyInfo.cs
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.csproj.CoreCompileInputs.cache
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.dll
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\refint\DatatypeLibrary.dll
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.pdb
+C:\Users\RonnyOchiengOmondi\OneDrive - Syncfusion\Desktop\Projects\NSDatatype\DatatypeLibrary\obj\Debug\net10.0\ref\DatatypeLibrary.dll
+F:\DatatypeLibrary\bin\Debug\net10.0\DatatypeLibrary.deps.json
+F:\DatatypeLibrary\bin\Debug\net10.0\DatatypeLibrary.dll
+F:\DatatypeLibrary\bin\Debug\net10.0\DatatypeLibrary.pdb
+F:\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.csproj.AssemblyReference.cache
+F:\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+F:\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.AssemblyInfoInputs.cache
+F:\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.AssemblyInfo.cs
+F:\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.csproj.CoreCompileInputs.cache
+F:\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.dll
+F:\DatatypeLibrary\obj\Debug\net10.0\refint\DatatypeLibrary.dll
+F:\DatatypeLibrary\obj\Debug\net10.0\DatatypeLibrary.pdb
+F:\DatatypeLibrary\obj\Debug\net10.0\ref\DatatypeLibrary.dll
